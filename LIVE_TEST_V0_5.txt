@@ -1,0 +1,9 @@
+KOMPAS BOM Manager 0.5 — 30.12.2026
+19/19 automated tests passed; all 4 column combinations in both workbook modes.
+Native Windows Tk UI on independent neutral KOMPAS-3D v25 fixture:
+- Default body rows white, XLSX fillId 0 (no fill).
+- Selected an individual section color through actual palette dialog; both tabs updated.
+- Reset via «По умолчанию» then «Применить» cleared all saved colors; verified reload.
+- Both checkbox combinations independently change visible columns without changing tree expansion.
+- Both actual UI export commands tested; XML/ZIP content and headers verified.
+- User's working documents not read or modified. Neutral fixture hash unchanged.
